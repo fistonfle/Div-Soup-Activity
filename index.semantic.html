@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Div Soup Activity - Semantic HTML Version</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; }
+        .container { max-width: 600px; margin: 0 auto; }
+        header { background: #333; color: white; padding: 20px; margin-bottom: 20px; }
+        h1 { font-size: 2em; margin: 0; }
+        .meta { color: #ccc; font-size: 0.9em; margin-top: 10px; }
+        nav { background: #f4f4f4; padding: 10px; margin-bottom: 20px; }
+        nav ul { list-style: none; padding: 0; margin: 0; }
+        nav li { margin: 5px 0; }
+        nav a { text-decoration: none; color: #333; }
+        main { margin-bottom: 20px; }
+        article { padding: 20px; border: 1px solid #ddd; margin-bottom: 20px; }
+        h2 { color: #333; margin-top: 0; }
+        figure { margin: 10px 0; }
+        img { max-width: 100%; height: auto; }
+        figcaption { font-size: 0.9em; color: #666; margin-top: 5px; }
+        blockquote { background: #f0f0f0; padding: 15px; margin: 15px 0; border-left: 4px solid #333; }
+        section { margin: 20px 0; }
+        h3 { margin-top: 0; }
+        ul { list-style: none; padding: 0; }
+        li { margin: 10px 0; }
+        .search { margin: 20px 0; }
+        .search input { padding: 8px; width: 200px; }
+        footer { background: #333; color: white; padding: 20px; margin-top: 40px; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Website</h1>
+            <p class="meta">Created on <time datetime="2024-09-03">September 3, 2024</time></p>
+        </header>
+        
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        
+        <main>
+            <article>
+                <h2>Welcome to My Site</h2>
+                <p class="meta">Posted on <time datetime="2024-09-03">September 3, 2024</time></p>
+                <figure>
+                    <img src="https://picsum.photos/300/150" alt="Website homepage showing a simple layout">
+                    <figcaption>My first website homepage</figcaption>
+                </figure>
+                <p>This is my first website. I'm learning HTML and CSS.</p>
+                <blockquote>
+                    "Learning web development is fun and exciting!"
+                </blockquote>
+                <p>I hope you enjoy browsing my site.</p>
+            </article>
+            
+            <section>
+                <h3>Learn More</h3>
+                <ul>
+                    <li><a href="#html">HTML Basics</a></li>
+                    <li><a href="#css">CSS Styling</a></li>
+                    <li><a href="#javascript">JavaScript</a></li>
+                </ul>
+            </section>
+        </main>
+        
+        <div class="search">
+            <label for="search-input">Search:</label>
+            <input type="text" id="search-input" placeholder="Search...">
+        </div>
+        
+        <footer>
+            <p>&copy; 2024 My Website. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
